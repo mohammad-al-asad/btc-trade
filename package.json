@@ -3,10 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node init && node initiate && next dev",
-    "build": "node init && node initiate && next build",
+    "dev": "node initiate && next dev",
+    "build": "node initiate && next build",
     "postinstall": "prisma generate",
-    "start": "node init && node initiate && next start",
+    "start": "node initiate && next start",
     "lint": "eslint"
   },
   "dependencies": {
